@@ -4,7 +4,7 @@ Selected public GitHub documentation repository for realistic OnboardAI test sam
 
 - Repository: <https://github.com/evanagor2005/OnboardAI-Public-Test>
 - Selected branch: `main`
-- Last corpus update: 2026-11-09
+- Last corpus update: 2026-12-05
 
 All documents under `docs/` are **realistic sample documents** for a fictional demo company, Cedar Works. They contain no real employee records, secrets, or adopted company policies. No real-document project-team approvals are asserted. Each approved document is explicitly marked as a realistic sample.
 
@@ -32,6 +32,8 @@ This table is the complete approved file list for the test corpus. Adding a file
 | [docs/shared/company-handbook.md](docs/shared/company-handbook.md) | Company-wide shared | Source evidence, access, learning, and support |
 | [docs/shared/team-onboarding-demo.md](docs/shared/team-onboarding-demo.md) | Company-wide shared | One document with `team = software` and `team = HR` sections for milestone 1 |
 | [docs/shared/it-accounts-and-security.md](docs/shared/it-accounts-and-security.md) | Company-wide shared | Company accounts, managed devices, and access requests |
+| [docs/shared/building-access-badges.md](docs/shared/building-access-badges.md) | Company-wide shared | Building access badges: requests, pickup, and access levels |
+| [docs/shared/badge-request-process.md](docs/shared/badge-request-process.md) | Company-wide shared | Badge request process for new hires: requests, pickup, and replacements |
 | [docs/shared/new-hire-checklist-for-managers.md](docs/shared/new-hire-checklist-for-managers.md) | Company-wide shared | Shared HR, IT, and manager onboarding responsibilities |
 | [docs/shared/travel-and-expense-reimbursement.md](docs/shared/travel-and-expense-reimbursement.md) | Company-wide shared | Travel approval and expense reimbursement |
 

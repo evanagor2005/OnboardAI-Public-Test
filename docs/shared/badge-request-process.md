@@ -3,8 +3,8 @@
 Document type: realistic sample document for the fictional Cedar Works demo company.
 Classification: company-wide shared content.
 Document owner: Workplace security lead.
-Created: YYYY-MM-DD (simulated source date).
-Last updated: YYYY-MM-DD (simulated source date).
+Created: 2026-12-05 (simulated source date).
+Last updated: 2026-12-05 (simulated source date).
 Review status: AI-drafted; reviewed by Evan Agor for accuracy and realism and approved for the synthetic evaluation corpus.
 
 This is synthetic evaluation content. Badge procedures, desks, and timelines are fictional Cedar Works examples, not adopted company policy or a real building system. Dates are simulated source metadata, not Git commit timestamps.
