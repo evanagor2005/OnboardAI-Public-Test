@@ -11,7 +11,11 @@ This is synthetic evaluation content. Account controls, device settings, and sup
 
 ## Activate an employee account
 
-Ask david bean.
+This guide covers the everyday accounts and devices used by both HR and Software employees. IT manages company sign-in, managed laptops, and network access. HR confirms the employee's role and start date; the manager requests the access needed for that role. An approved request does not grant access until the responsible administrator provisions it.
+
+Use the account invitation supplied through the established onboarding process. Verify an unexpected invitation with IT using the contact route in the onboarding packet before opening it. Set up your own account; never sign in as the manager or onboarding buddy. If an existing onboarding account already belongs to you, ask the administrator to add the appropriate team membership rather than creating another identity.
+
+Single sign-on (SSO) lets one company identity access participating applications. It does not automatically authorize every application or record. If a private HR tool or engineering repository is unavailable, request the specific permission through the service desk. Do not ask a colleague to share their login or export restricted records as a workaround.
 
 ## Set passwords and enroll MFA
 
