@@ -23,7 +23,7 @@ Every foreign key must have an index. Add other indexes only for a measured quer
 
 Create a migration with the service's migration framework and commit it in the same merge request as the code that depends on it. Each migration must make exactly one logical change and have a name that describes it. Never edit a migration that has been applied in any shared environment; create a follow-up migration instead.
 
-Use the expand-and-contract pattern for every change that affects existing data: add the new column or table, deploy code that writes both forms, backfill in batches of at most 50,000 rows, switch reads to the new form, and remove the old form only in a later release. Any migration that drops or renames a column requires approval from a database reviewer before merging.
+Use the expand-and-contract pattern for every change that affects existing data: add the new column or table, deploy code that writes both forms, backfill in batches of at most 100,000 rows, switch reads to the new form, and remove the old form only in a later release. Any migration that drops or renames a column requires approval from a database reviewer before merging.
 
 ## Review and apply migrations
 
